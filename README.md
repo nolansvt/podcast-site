@@ -1,6 +1,6 @@
-# Podcasts!
+# Pilocast
 
-Website of the Podcasts! app for iPhone: overview, support and privacy policy, in 17 languages.
+Website of the Pilocast app for iPhone: overview, support and privacy policy, in 17 languages.
 
 https://nolansvt.github.io/podcast-site/
 
